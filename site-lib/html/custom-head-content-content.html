@@ -5,43 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
         .cm-sizer .inline-title, .markdown-preview-view .inline-title {
-            font-family: "Inter";
-            font-weight: 900;
-            font-size: xx-large;
-            text-align: center;
-            color: blueviolet;
+            font-family: "Inter" !important;
+            font-weight: 900 !important;
+            font-size: xx-large !important;
+            text-align: center !important;
+            color: blueviolet !important;
         }
 
         .cm-header-1, .markdown-preview-view h1 {
-            font-family: "Inter";
+            font-family: "Inter" !important;
             font-weight: 900 !important;
-            text-align: center;
-            text-transform: uppercase;
-            color: red;
+            text-align: center !important;
+            text-transform: uppercase !important;
+            color: red !important;
         }
 
         .cm-header-2, .markdown-preview-view h2 {
-            font-family: "Inter";
+            font-family: "Inter" !important;
             font-weight: 900 !important;
-            text-align: center;
-            text-transform: capitalize;
-            color: green;
+            text-align: center !important;
+            text-transform: capitalize !important;
+            color: green !important;
         }
 
         .cm-header-3, .markdown-preview-view h3 {
-            font-family: "Inter";
-            font-weight: 800;
-            text-align: center;
-            text-transform: capitalize;
-            color: orange;
+            font-family: "Inter" !important;
+            font-weight: 800 !important;
+            text-align: center !important;
+            text-transform: capitalize !important;
+            color: orange !important;
         }
 
         .cm-header-4, .markdown-preview-view h4 {
-            font-family: "Inter";
-            font-weight: 700;
-            text-align: center;
-            text-transform: capitalize;
-            color: teal;
+            font-family: "Inter" !important;
+            font-weight: 700 !important;
+            text-align: center !important;
+            text-transform: capitalize !important;
+            color: teal !important;
         }
 
         strong, .cm-strong {
@@ -54,15 +54,15 @@
         /* Contenitore principale: zero bordi esterni, zero sfondi */
         .callout[data-callout="multi-column"],
         .markdown-rendered .callout[data-callout="multi-column"] {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0; /* Gestito dai padding laterali per centrare la linea */
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 0 !important; /* Gestito dai padding laterali per centrare la linea */
         background: transparent !important;
         border: 0 !important;
         outline: none !important;
         box-shadow: none !important;
         padding: 0 !important;
-        margin: 1em 0;
+        margin: 1em 0 !important;
         }
 
         .callout[data-callout="multi-column"] > .callout-title {
@@ -70,13 +70,13 @@
         }
 
         .callout[data-callout="multi-column"] > .callout-content {
-        display: contents;
+        display: contents !important;
         }
 
         /* Colonne interne: trasparenti e senza bordi esterni */
         .callout[data-callout="multi-column"] > .callout-content > .callout {
-        flex: 1 1 250px;
-        min-width: 0;
+        flex: 1 1 250px !important;
+        min-width: 0 !important;
         background: transparent !important;
         border: 0 !important;
         outline: none !important;
@@ -108,41 +108,41 @@
 
         /* Adattamento immagini dentro le colonne */
         .callout[data-callout="multi-column"] img {
-        max-width: 100%;
-        height: auto;
+        max-width: 100% !important;
+        height: auto !important;
         }
 
         /* --- Proporzioni personalizzate --- */
         /* 2-1 */
         .callout[data-callout="multi-column"][data-callout-metadata*="2-1"] > .callout-content > .callout:nth-child(1) {
-        flex: 2 1 300px;
+        flex: 2 1 300px !important;
         }
         .callout[data-callout="multi-column"][data-callout-metadata*="2-1"] > .callout-content > .callout:nth-child(2) {
-        flex: 1 1 200px;
+        flex: 1 1 200px !important;
         }
 
         /* 1-2 */
         .callout[data-callout="multi-column"][data-callout-metadata*="1-2"] > .callout-content > .callout:nth-child(1) {
-        flex: 1 1 200px;
+        flex: 1 1 200px !important;
         }
         .callout[data-callout="multi-column"][data-callout-metadata*="1-2"] > .callout-content > .callout:nth-child(2) {
-        flex: 2 1 300px;
+        flex: 2 1 300px !important;
         }
 
         /* 3-1 */
         .callout[data-callout="multi-column"][data-callout-metadata*="3-1"] > .callout-content > .callout:nth-child(1) {
-        flex: 3 1 350px;
+        flex: 3 1 350px !important;
         }
         .callout[data-callout="multi-column"][data-callout-metadata*="3-1"] > .callout-content > .callout:nth-child(2) {
-        flex: 1 1 180px;
+        flex: 1 1 180px !important;
         }
 
         /* 1-3 */
         .callout[data-callout="multi-column"][data-callout-metadata*="1-3"] > .callout-content > .callout:nth-child(1) {
-        flex: 1 1 180px;
+        flex: 1 1 180px !important;
         }
         .callout[data-callout="multi-column"][data-callout-metadata*="1-3"] > .callout-content > .callout:nth-child(2) {
-        flex: 3 1 350px;
+        flex: 3 1 350px !important;
         }
     </style>
 </head>
